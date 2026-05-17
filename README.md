@@ -13,7 +13,7 @@ IGN is a deflationary ERC20 with permanently locked PancakeSwap V3 liquidity. Tw
 | IGN Token | [`0x11ed3B12D99D508F926c870Fb44F472001842c96`](https://monadscan.com/address/0x11ed3B12D99D508F926c870Fb44F472001842c96) |
 | IgnisForge | [`0x2274C38dbBCFe85883cB28DEb8c9ee47905Dd2bb`](https://monadscan.com/address/0x2274C38dbBCFe85883cB28DEb8c9ee47905Dd2bb) |
 | IgnisVault | [`0xFAe72fE7B901329a00C83501b4675b8271c27aa3`](https://monadscan.com/address/0xFAe72fE7B901329a00C83501b4675b8271c27aa3) |
-| IGNStakingPool | Deploying May 20 2026 |
+| IGNStakingPool | [`0x9dfc3eB1C703B48E158D8Bc189CA37d8c77F80b1`](https://monadscan.com/address/0x9dfc3eB1C703B48E158D8Bc189CA37d8c77F80b1) |
 
 ---
 
